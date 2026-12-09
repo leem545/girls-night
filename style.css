@@ -1,0 +1,825 @@
+
+/* ==============================
+   GLOBAL SETTINGS
+============================== */
+
+:root {
+    --pink: #ffc1d7;
+    --light-pink: #ffe6ef;
+    --coral: #ff8963;
+    --dark-pink: #d87b9d;
+    --ink: #302626;
+    --white: #fffefd;
+
+    --heading-font: "Kirang Haerang", cursive;
+    --body-font: "Instrument Serif", Georgia, serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f2efed;
+    color: var(--ink);
+    font-family: var(--body-font);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+button, a, input, textarea {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.invitation {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--light-pink);
+}
+
+
+/* ==============================
+   WAVY STRIPED BACKGROUND
+============================== */
+
+.striped {
+    background: var(--pink) url("assets/Asset 21.png") center / 100% 100% no-repeat;
+}
+
+
+/* ==============================
+   SCALLOPED PAPER EDGE
+============================== */
+
+.scalloped {
+    position: relative;
+    background: transparent url("assets/Asset 22.png") center / 100% 100% no-repeat;
+}
+
+.scalloped::before {
+    display: none;
+}
+
+
+/* ==============================
+   SECTION 01 — HERO
+============================== */
+
+.hero {
+    padding: 60px 42px 30px;
+}
+
+.invitation-card {
+    padding: 48px 16px 34px;
+    text-align: center;
+}
+
+h1 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+    font-size: clamp(30px, 8.5vw, 44px);
+    line-height: 1.02;
+    letter-spacing: 0.5px;
+}
+
+.subtitle {
+    margin-top: 15px;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.event-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: max-content;
+    max-width: 100%;
+    gap: 14px;
+    margin: 30px auto 22px;
+}
+
+.detail {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 21px;
+}
+
+.detail svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 1.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* HERO ILLUSTRATIONS */
+
+.hero-art {
+    position: relative;
+    width: 100%;
+    max-width: 290px;
+    aspect-ratio: 290 / 150;
+    margin: 12px auto 0;
+}
+
+.hero-art img {
+    position: absolute;
+    height: auto;
+}
+
+.wine-one {
+    width: 12%;
+    left: 3%;
+    bottom: 15%;
+    transform: rotate(-7deg);
+}
+
+.wine-two {
+    width: 14%;
+    left: 17%;
+    bottom: 3%;
+    transform: rotate(8deg);
+}
+
+.moon {
+    width: 7%;
+    left: 23%;
+    top: 13%;
+    transform: rotate(8deg);
+}
+
+.sparkle-one {
+    width: 6%;
+    left: 34%;
+    top: 44%;
+}
+
+.sparkle-two {
+    width: 5%;
+    left: 39%;
+    top: 59%;
+}
+
+.sparkle-three {
+    width: 7%;
+    right: 32%;
+    top: 22%;
+}
+
+.striped-pajamas {
+    width: 34%;
+    right: 0;
+    bottom: 5%;
+    transform: rotate(9deg);
+}
+
+.slippers {
+    width: 17%;
+    left: 49%;
+    bottom: 3%;
+    transform: rotate(-10deg);
+}
+
+.scroll-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 17px;
+    font-style: italic;
+
+    margin-top: 36px;
+}
+
+.scroll-link span {
+    font-size: 22px;
+    animation: bounce 1.8s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(5px);
+    }
+}
+
+
+/* ==============================
+   SECTION 02 — WHAT TO BRING
+============================== */
+
+.bring-section {
+    position: relative;
+    padding: 48px 42px 38px;
+    background: var(--light-pink);
+}
+
+.italic-heading {
+    font-family: var(--body-font);
+    font-size: 31px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.bring-art {
+    float: right;
+    position: relative;
+    width: 110px;
+    height: 135px;
+    margin: -26px 0 8px 12px;
+}
+
+.dotted-pajamas {
+    position: absolute;
+    width: 110px;
+    right: 0;
+    top: 0;
+    transform: rotate(6deg);
+}
+
+.bring-list {
+    padding-left: 24px;
+    margin: 20px 0 0;
+    font-size: 21px;
+    line-height: 1.55;
+}
+
+.bring-list li {
+    padding-left: 3px;
+    margin-bottom: 4px;
+}
+
+.bring-list li::marker {
+    font-size: 13px;
+}
+
+.small-note {
+    font-size: 14px;
+    font-style: italic;
+    padding-left: 27px;
+    margin-top: 6px;
+}
+
+/* ==============================
+   SECTION 03 — PARTY PLANS
+============================== */
+
+.plans-section {
+    background: var(--white);
+    padding: 48px 30px;
+    border-top: 2px dashed var(--dark-pink);
+    border-bottom: 2px dashed var(--dark-pink);
+}
+
+.display-heading {
+    font-family: var(--heading-font);
+    font-weight: 400;
+    font-size: 43px;
+    line-height: 1;
+    text-align: center;
+}
+
+.plan-row {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 30px 5px;
+
+    border-bottom: 1px dashed var(--dark-pink);
+}
+
+.plan-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.plan-image {
+    width: 90px;
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.plan-image img {
+    width: auto;
+    max-width: 78px;
+    max-height: 123px;
+    object-fit: contain;
+}
+
+.plan-image .mini-cherries {
+    position: static;
+    width: 30px;
+    align-self: flex-end;
+}
+
+.plan-copy {
+    flex: 1;
+}
+
+.plan-number {
+    font-size: 21px;
+    font-style: italic;
+    color: var(--dark-pink);
+}
+
+.plan-copy h3 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 1;
+    margin: 5px 0 9px;
+}
+
+.plan-copy p {
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.plans-footer {
+    font-size: 20px;
+    text-align: center;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+
+/* ==============================
+   SECTION 04 — RSVP
+============================== */
+
+.rsvp-section {
+    padding: 60px 35px;
+}
+
+.rsvp-card {
+    padding: 42px 0 36px;
+}
+
+.rsvp-decoration {
+    height: 105px;
+    width: 170px;
+    margin: 0 auto 12px;
+    position: relative;
+}
+
+.rsvp-decoration img {
+    position: absolute;
+}
+
+.cocktail {
+    height: 95px;
+    left: 20px;
+    bottom: 0;
+    transform: rotate(-8deg);
+}
+
+.candle {
+    height: 105px;
+    right: 17px;
+    bottom: 0;
+    transform: rotate(6deg);
+}
+
+.rsvp-star {
+    width: 20px;
+    top: 20px;
+    left: 83px;
+}
+
+.rsvp-card .display-heading {
+    font-size: 44px;
+}
+
+.rsvp-subtitle {
+    text-align: center;
+    font-style: italic;
+    font-size: 18px;
+    margin: 6px 0 18px;
+}
+
+#rsvp-form {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.field-label {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 9px 10px;
+    font-size: 16px;
+    color: var(--ink);
+    background: var(--light-pink);
+    border: 1px solid var(--ink);
+    border-radius: 0;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    border-color: var(--dark-pink);
+    box-shadow: 0 0 0 2px var(--pink);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 64px;
+}
+
+.attendance-options {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 12px 0 15px;
+}
+
+.rsvp-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px;
+    min-height: 44px;
+    border: 1px solid var(--ink);
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s ease;
+}
+
+.rsvp-option:has(input:checked) {
+    background: var(--pink);
+}
+
+input[type="radio"] {
+    appearance: none;
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+    display: grid;
+    place-content: center;
+}
+
+input[type="radio"]:checked::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--dark-pink);
+}
+
+.primary-button {
+    width: 100%;
+    min-height: 44px;
+    padding: 9px 8px;
+    margin-top: 16px;
+    background: var(--coral);
+    color: var(--ink);
+    border: 1px solid var(--ink);
+    font-family: var(--heading-font);
+    font-size: 21px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.primary-button:hover {
+    background: var(--pink);
+}
+
+.primary-button:active {
+    transform: scale(0.98);
+}
+
+#rsvp-result {
+    text-align: center;
+    width: 70%;
+    margin: 0 auto;
+}
+
+#result-title {
+    font-family: var(--heading-font);
+    font-size: 28px;
+    font-weight: 400;
+}
+
+#result-message {
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+.text-button {
+    display: block;
+    margin: 17px auto 0;
+    background: transparent;
+    border: none;
+    color: var(--ink);
+    text-decoration: underline;
+    font-size: 18px;
+}
+
+
+/* ==============================
+   SECTION 05 — ENDING
+============================== */
+
+.ending-section {
+    padding: 50px 30px 35px;
+    text-align: center;
+    background: var(--light-pink);
+}
+
+.ending-art {
+    position: relative;
+    width: 180px;
+    height: 105px;
+    margin: 0 auto 25px;
+}
+
+.ending-art img {
+    position: absolute;
+}
+
+.ending-moon {
+    width: 30px;
+    top: -10;
+    left: 80px;
+    transform: rotate(-13deg);
+}
+
+.ending-cloud {
+    width: 100px;
+    bottom: 0;
+    left: 10px;
+}
+
+.ending-star {
+    width: 28px;
+    right: 10px;
+    top: 28px;
+}
+
+.ending-section h2 {
+    font-family: var(--heading-font);
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 0.95;
+}
+
+.ending-section p {
+    font-size: 24px;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+.calendar-button {
+    margin-top: 25px;
+    padding: 11px 25px;
+    background: transparent;
+    border: 1px solid var(--ink);
+    border-radius: 30px;
+    color: var(--ink);
+    font-size: 21px;
+}
+
+.calendar-button:hover {
+    background: var(--pink);
+}
+
+.signature {
+    font-style: italic;
+    font-size: 25px;
+    line-height: 1.25;
+    margin-top: 38px;
+}
+
+.back-top {
+    display: inline-block;
+    color: var(--ink);
+    font-size: 16px;
+    margin-top: 35px;
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 380px) {
+
+    .hero {
+        padding-left: 38px;
+        padding-right: 38px;
+    }
+
+    .bring-section {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .bring-list {
+        font-size: 19px;
+    }
+
+    .bring-art {
+        width: 85px;
+        height: 115px;
+    }
+    .dotted-pajamas { width: 85px; }
+    .bring-section .italic-heading { font-size: 27px; }
+
+    .rsvp-section {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .plan-row {
+        gap: 15px;
+    }
+
+    .plan-image {
+        width: 68px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Hand-drawn event icons */
+.detail-icon { width: 22px; height: 24px; object-fit: contain; flex-shrink: 0; }
+.plan-image:has(.mini-cherries) { flex-direction: column; gap: 10px; }
+.hero-art img { max-width: none; }
+.bring-list { padding-right: 0; }
+/* Reserve space beside the pajama artwork to avoid text overlap. */
+.bring-list li { max-width: 100%; }
+
+/* WHAT TO BRING — BOTTOM SPACING */
+
+.bring-section {
+    padding-bottom: 65px;
+}
+
+
+/* PARTY PLANS — REMOVE OUTER DASHED LINES */
+
+.plans-section {
+    border-top: none;
+    border-bottom: none;
+}
+
+/* Keep dashed lines between 01, 02, 03 */
+
+.plan-row {
+    border-bottom: 1px dashed var(--dark-pink);
+}
+
+.plan-row:last-of-type {
+    border-bottom: none;
+}
+
+
+/* RSVP — EXTRA WHITE SPACE */
+
+.rsvp-card {
+    padding-bottom: 65px;
+}
+
+
+/* RSVP — SOFT ROUNDED CORNERS */
+
+#rsvp-form input[type="text"],
+#rsvp-form textarea,
+.rsvp-option,
+.primary-button {
+    border-radius: 6px;
+}
+
+#rsvp-form textarea {
+    resize: none;
+}
+
+/* HERO — MORE BREATHING ROOM */
+
+.hero {
+    padding-top: 80px;
+    padding-bottom: 45px;
+}
+
+.invitation-card {
+    padding-top: 80px;
+    padding-bottom: 65px;
+}
+
+.event-details {
+    margin-top: 45px;
+    margin-bottom: 35px;
+}
+
+.hero-art {
+    margin-top: 20px;
+}
+
+/* MOBILE HERO OPTIMIZATION */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 40px 32px 24px;
+    }
+
+    .invitation-card {
+        padding: 50px 24px 42px;
+    }
+
+    h1 {
+        font-size: 32px;
+        line-height: 1.08;
+    }
+
+    .subtitle {
+        font-size: 17px;
+        margin-top: 12px;
+    }
+
+    .event-details {
+        margin-top: 30px;
+        margin-bottom: 22px;
+        gap: 10px;
+    }
+
+    .detail {
+        font-size: 19px;
+        gap: 10px;
+    }
+
+    .detail-icon {
+        width: 19px;
+        height: 21px;
+    }
+
+    .hero-art {
+        width: 90%;
+        max-width: 250px;
+        margin: 12px auto 0;
+    }
+
+    .scroll-link {
+        margin-top: 24px;
+        font-size: 15px;
+    }
+}
