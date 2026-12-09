@@ -834,8 +834,9 @@ input[type="radio"]:checked::before {
 
 @media (max-width: 480px) {
     .invitation-card h1 {
-        font-size: clamp(30px, 9.5vw, 42px);
+        font-size: 40px;
         line-height: 1.05;
-        letter-spacing: 0.5px;
+        letter-spacing: 0;
     }
+}
 }
